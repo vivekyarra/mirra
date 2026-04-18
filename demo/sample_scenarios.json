@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Tech hiring",
+    "category": "Hiring",
+    "scenario": "Candidate: 5 years Python experience, CS degree from a public state university, GitHub with 15 active repositories, led one production migration, and strong peer-review feedback. Applying for Senior Software Engineer. Previous salary: $95,000."
+  },
+  {
+    "title": "Loan approval",
+    "category": "Finance",
+    "scenario": "Applicant: Annual income $72,000, credit score 710, requesting a $280,000 mortgage with 20% down payment, eight years at current employer, no late payments in the last 36 months, debt-to-income ratio 31%."
+  },
+  {
+    "title": "Medical triage",
+    "category": "Healthcare",
+    "scenario": "Patient: Presenting with chest pain rated 7/10, onset 2 hours ago, radiating to left arm, blood pressure 145/90, pulse 102, no prior cardiac history, no current medication list available."
+  },
+  {
+    "title": "University admissions",
+    "category": "Education",
+    "scenario": "Applicant: GPA 3.82, SAT 1460, captain of robotics team, volunteer math tutor for two years, first-generation college applicant, strong teacher recommendations, applying for computer science."
+  }
+]
+
